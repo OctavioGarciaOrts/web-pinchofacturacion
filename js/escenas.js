@@ -18,21 +18,25 @@
     factura: 'img/escenas/factura.webp',
     lista: 'img/escenas/lista.webp',
     mant: 'img/escenas/mantenimientos.webp',
+    cobros: 'img/escenas/cobros.webp',
+    crm: 'img/escenas/crm.webp',
     acerca: 'img/escenas/acerca.webp'
   };
-  var GRUPOS = ['Una factura, de principio a fin', 'Todas las facturas del año', 'Todas las tablas, igual de fáciles', 'Pincho Facturación'];
+  var GRUPOS = ['Una factura, de principio a fin', 'Todas las facturas del año', 'Cada recibo, a su tiempo', 'Clientes que están por llegar', 'Todas las tablas, igual de fáciles', 'Pincho Facturación'];
   // Cada toma: foto, grupo (título), zoom al empezar y al acabar, y el punto de la foto al que mira la cámara (0 a 1)
   var TOMAS = [
     { foto: 'factura', grupo: 0, z: [1.5, 1.2], c: [[0.2, 0.22], [0.3, 0.3]] },
     { foto: 'factura', grupo: 0, z: [1.0, 1.14], c: [[0.5, 0.5], [0.78, 0.42]] },
     { foto: 'lista', grupo: 1, z: [1.45, 1.2], c: [[0.22, 0.18], [0.4, 0.62]] },
     { foto: 'lista', grupo: 1, z: [1.12, 1.0], c: [[0.7, 0.55], [0.5, 0.5]] },
-    { foto: 'mant', grupo: 2, z: [1.0, 1.2], c: [[0.5, 0.5], [0.3, 0.32]] },
-    { foto: 'mant', grupo: 2, z: [1.35, 1.15], c: [[0.08, 0.5], [0.2, 0.62]] },
-    { foto: 'acerca', grupo: 3, z: [1.22, 1.0], c: [[0.22, 0.4], [0.5, 0.5]] }
+    { foto: 'cobros', grupo: 2, z: [1.4, 1.15], c: [[0.25, 0.25], [0.55, 0.45]] },
+    { foto: 'crm', grupo: 3, z: [1.35, 1.1], c: [[0.2, 0.25], [0.5, 0.35]] },
+    { foto: 'mant', grupo: 4, z: [1.0, 1.2], c: [[0.5, 0.5], [0.3, 0.32]] },
+    { foto: 'mant', grupo: 4, z: [1.35, 1.15], c: [[0.08, 0.5], [0.2, 0.62]] },
+    { foto: 'acerca', grupo: 5, z: [1.22, 1.0], c: [[0.22, 0.4], [0.5, 0.5]] }
   ];
   // Transición con la que se pasa de cada toma a la siguiente
-  var EFECTOS = ['barrido', 'persiana', 'mosaico', 'iris', 'barrido', 'persiana', 'mosaico'];
+  var EFECTOS = ['barrido', 'persiana', 'mosaico', 'iris', 'barrido', 'persiana', 'mosaico', 'iris', 'barrido'];
   var DUR = quieto ? 4500 : 2000, TRANS = quieto ? 700 : 620;
   var TOTAL = TOMAS.length * DUR;
 
@@ -134,7 +138,7 @@
     num.textContent = '0' + (g + 1);
     texto.textContent = GRUPOS[g];
     titulo.classList.remove('cambia'); void titulo.offsetWidth; titulo.classList.add('cambia');
-    pies.forEach(function (d, i) { d.classList.toggle('activo', i === g); });
+    pies.forEach(function (d, i) { d.classList.toggle('activo', i === [0, 1, 2, 2, -1, -1][g]); });
   }
 
   function pintar() {
