@@ -278,6 +278,7 @@
         <tr><td>Gestor de documentos</td><td>Guarda contratos, albaranes firmados y cualquier papel junto a su cliente o proveedor. Escanéalos con el móvil o la cámara del ordenador.</td></tr>
         <tr><td>Envío de documentos</td><td>Facturas y presupuestos por correo electrónico o WhatsApp desde la vista previa. Facturas también en inglés y francés.</td></tr>
         <tr><td>Comodidad</td><td>Menú arriba o en el lateral con buscador, dictado por voz, atajos de teclado, tema claro u oscuro y aviso de quién llama. Menús, accesos y pantalla de inicio a la medida de cada usuario, con permisos que impiden sacar datos en masa. Listas de cientos de miles de registros sin esperas, varias empresas con cambio en un clic, la configuración se lleva a otro equipo con un archivo y el manual de usuario se abre desde el propio programa.</td></tr>
+        <tr><td>Pincho IA</td><td>Pregunta a tus datos con tus palabras, por escrito o dictando, y pasa la respuesta a Excel, Word o PDF. Lee facturas y albaranes de tus proveedores y los deja listos para revisar y ordena las observaciones con un clic. Desactivado de serie: lo activa la empresa, con el proveedor de IA que elija.</td></tr>
       </tbody>
     </table>
     <div class="total-factura" data-al-ver><span>TOTAL</span><strong>Más de <span data-contar="600">600</span> funciones</strong></div>
@@ -351,6 +352,52 @@
     </figure>
   </div>
 </section>
+
+<!-- ============ PINCHO IA (común a los programas de gestión; fuente: PinchoManual\comun\pincho-ia.md) ============ -->
+<section class="seccion apartado" id="pincho-ia">
+  <div class="contenedor apartado-rejilla">
+    <div class="apartado-texto">
+      <div class="apartado-marca">
+        <img src="img/pincho-ia.webp" alt="" width="120" height="120" loading="lazy">
+        <div>
+          <p class="estado listo">Incluido en Pincho Facturación</p>
+          <p class="apartado-para">Común a los programas de gestión Pincho</p>
+        </div>
+      </div>
+      <h2>Pincho IA</h2>
+      <p class="entradilla">Pregunta a tus datos con tus propias palabras. Pincho IA busca en tu empresa, te da la respuesta al momento, lee los papeles de tus proveedores y pone en orden lo que escribes deprisa. Viene desactivado: lo enciendes tú, si lo quieres.</p>
+      <ul class="ventajas destacados">
+        <li>Pregunta por escrito o dictando: ventas, cobros, existencias, comparaciones con otros periodos… La respuesta se pasa a Excel, Word, PDF o imagen.</li>
+        <li>Lee facturas y albaranes de tus proveedores: arrástralas al chat o déjalas en una carpeta común. Quedan en «Facturas recibidas» o «Albaranes recibidos» para que una persona las revise: nada se registra solo.</li>
+        <li>«Ordenar el texto» en las observaciones: un clic las deja claras, viendo el antes y el después, y no cambia nada hasta que lo aceptas.</li>
+        <li>Solo consulta: no modifica, no borra ni paga nada por su cuenta.</li>
+        <li>También puedes conectar la IA que ya usas, como Claude, incluso desde el móvil, con un código de un solo uso que puedes anular cuando quieras.</li>
+      </ul>
+      <h3 class="ia-titulo">Tus datos, bajo tu control</h3>
+      <ul class="ventajas ia-privacidad">
+        <li>Lo activa la empresa y lo da usuario a usuario, con permisos para cada función.</li>
+        <li>Tú eliges qué tipos de datos se comparten. Las contraseñas, la configuración, las cuentas bancarias y los datos personales sensibles nunca salen; los datos de empleados y de contacto, solo si el responsable lo autoriza.</li>
+        <li>Funciona con el proveedor de IA que elijas: Claude u otros compatibles. Los datos van directos de tu equipo a tu proveedor, sin pasar por nosotros, y el consumo lo pagas tú a tu proveedor según lo que uses.</li>
+        <li>Cada consulta queda registrada en el programa, con términos de uso y contrato de encargo de tratamiento para cumplir el RGPD.</li>
+      </ul>
+      <p class="nota">Necesita conexión a internet. Las respuestas las da una inteligencia artificial y pueden contener errores: revísalas antes de tomar decisiones.</p>
+    </div>
+    <figure class="chat-ia" data-al-ver>
+      <div class="chat-ia-marco" role="img" aria-label="Ejemplo de conversación con Pincho IA, con datos inventados">
+        <div class="chat-ia-cabecera"><img src="img/pincho-ia.webp" alt="" width="28" height="28"><span>Pincho IA</span><span class="chat-ia-luz"></span></div>
+        <p class="chat-ia-yo">¿Qué clientes me deben más de 1.000 € con recibos vencidos?</p>
+        <div class="chat-ia-ella">
+          <p>Hay 3 clientes con recibos vencidos por más de 1.000 €:</p>
+          <table><thead><tr><th scope="col">Cliente</th><th scope="col">Pendiente</th><th scope="col">Vence</th></tr></thead><tbody><tr><td>Distribuciones Ejemplo</td><td>2.340,00 €</td><td>hace 74 días</td></tr><tr><td>Comercial Muestra</td><td>1.815,50 €</td><td>hace 41 días</td></tr><tr><td>Reformas Demo</td><td>1.120,00 €</td><td>hace 33 días</td></tr></tbody></table>
+          <p class="chat-ia-exportar"><span>Excel</span><span>Word</span><span>PDF</span><span>Imagen</span></p>
+        </div>
+        <p class="chat-ia-escribe" aria-hidden="true"><span></span><span></span><span></span></p>
+      </div>
+      <figcaption class="nota">Ejemplo con datos inventados.</figcaption>
+    </figure>
+  </div>
+</section>
+
 
 <!-- ============ NORMATIVA: Ley Antifraude, VERI*FACTU y factura electrónica ============ -->
 <section class="seccion" id="verifactu">
@@ -514,6 +561,7 @@
       <details><summary>¿Puedo traer los datos de mi programa actual?</summary><p>Sí. Estudiamos tu caso y pasamos clientes, proveedores, artículos y, si se puede, el histórico de facturas.</p></details>
       <details><summary>¿Qué pasa si tengo un problema?</summary><p>Te atendemos por teléfono o por correo y, si hace falta, nos conectamos a tu ordenador en remoto, siempre con tu permiso, para resolverlo al momento.</p></details>
       <details><summary>¿Se adapta a mi sector?</summary><p>Tiene modos especiales para algunos sectores, como la fabricación de calzado, y forma parte de la familia de programas Pincho, con programas para TPV, talleres y más.</p></details>
+      <details><summary>¿Qué es Pincho IA y qué datos envía?</summary><p>Es un asistente de inteligencia artificial incluido en el programa para preguntar a tus datos con tus palabras, leer facturas de proveedores y ordenar textos. Viene desactivado: lo activa la empresa, usuario a usuario, con el proveedor de IA que elija (Claude u otros compatibles), y el consumo se paga directamente a ese proveedor. Solo envía la pregunta y los datos necesarios para responderla, de los tipos que la empresa haya autorizado; las contraseñas, la configuración, las cuentas bancarias y los datos personales sensibles nunca salen. Los documentos que le pasas sí se envían enteros, para poder leerlos. Los datos van directos de tu equipo a tu proveedor de IA, sin pasar por nosotros, y cada consulta queda registrada en el programa.</p></details>
       <details><summary>¿Está ya disponible?</summary><p>Está en la fase final de desarrollo. Si te interesa, escríbenos y te avisamos para que seas de los primeros en probarlo.</p></details>
     </div>
 
